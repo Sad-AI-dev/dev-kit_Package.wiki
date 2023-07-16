@@ -10,13 +10,13 @@ This class does not support code interaction during runtime.
 
 ## Properties
 
-- **Button Inputs** *List\<ButtonInput\>*
+- *private* **Button Inputs** *List\<ButtonInput\>*  
 This list stores all key presses being detected.
 
-- **Axis Inputs** *List\<AxisInput\>*
+- *private* **Axis Inputs** *List\<AxisInput\>*  
 This list stores all axis inputs being detected.
 
-- **Directional Inputs** *List\<DirectionalInput\>*
+- *private* **Directional Inputs** *List\<DirectionalInput\>*  
 This list stores all directional inputs being detected.
 
 ## Data Types
@@ -25,63 +25,63 @@ The input reciever contains 3 seperate input types, each with it's own settings 
 ### Button Input
 Button inputs are intended for single button inputs, and has the following properties:
 
-- **Name** *string*  
+- *public* **Name** *string*  
 Used for orginazation in the editor, has no technical purpose.
 
-- **On Button Down**  *UnityEvent*  
+- *public* **On Button Down**  *UnityEvent*  
 Invoked when a tracked input is pressed down.
-- **On Button Held** *UnityEvent*  
+- *public* **On Button Held** *UnityEvent*  
 Invoked when a tracked input is held down.
-- **On Button Up** *UnityEvent*  
+- *public* **On Button Up** *UnityEvent*  
 Invoked when a tracked input is released.  
         
-- **Codes** *List\<KeyCode\>*  
+- *public* **Codes** *List\<KeyCode\>*  
 List of keycodes, these keycodes are tracked for inputs.  
         
-- **Button Codes** *List\<string\>*  
+- *public* **Button Codes** *List\<string\>*  
 List of strings, these are input manager codes that are tracked for inputs.  
  
 ### Axis Input
 Axis inputs are intended for 2 seperate inputs that act as a singular float axis from -1 to 1. It has the following properties:
 
-- **Name** *string*  
+- *public* **Name** *string*  
 Used for orginazation in the editor, has no technical purpose.
 
-- **Output** *UnityEvent\<float\>*  
+- *public* **Output** *UnityEvent\<float\>*  
 Invoked every frame, outputs current axis value.  
         
-- **Pos Input** *List\<KeyCode\>*  
+- *public* **Pos Input** *List\<KeyCode\>*  
 List of keycodes, these keycodes are tracked for positive inputs along the axis.
-- **Neg Input** *List\<KeyCode\>*  
+- *public* **Neg Input** *List\<KeyCode\>*  
 List of keycodes, these keycodes are tracked for negative inputs along the axis.  
         
-- **Axis Codes** *List\<string\>*  
+- *public* **Axis Codes** *List\<string\>*  
 List of strings, these are input manager codes that are tracked for inputs.  
         
-- **Read Mouse Scroll Wheel** *bool*  
-[Marked for Deprication]
+- *public* **Read Mouse Scroll Wheel** *bool*  
+[Marked for Deprication]  
 When set to true, reads the mouse scroll wheel as input source. Scrolling up is represented as positive and down as negative.
 
 ### Directional Input
 Directional inputs are intended for 4 seperate inputs that act as a singular Vector2 from (-1, -1) to (1, 1). It has the following properties:
 
-- **Name** *string*  
+- *public* **Name** *string*  
 Used for orginazation in the editor, has no technical purpose.
-- **Output** *UnityEvent\<Vector2\>*  
+- *public* **Output** *UnityEvent\<Vector2\>*  
 Invoked every frame, outputs current directional value.  
         
-- **X Pos Input** *List\<KeyCode\>*  
+- *public* **X Pos Input** *List\<KeyCode\>*  
 List of keycodes, these keycodes are tracked for positive inputs along the X axis.
-- **X Neg Input** *List\<KeyCode\>*  
+- *public* **X Neg Input** *List\<KeyCode\>*  
 List of keycodes, these keycodes are tracked for negative inputs along the X axis.
-- **Y Pos Input** *List\<KeyCode\>*  
+- *public* **Y Pos Input** *List\<KeyCode\>*  
 List of keycodes, these keycodes are tracked for positive inputs along the Y axis.
-- **Y Neg Input** *List\<KeyCode\>*  
+- *public* **Y Neg Input** *List\<KeyCode\>*  
 List of keycodes, these keycodes are tracked for negative inputs along the Y axis.  
         
-- **X axis Codes** *List\<string\>*  
+- *public* **X axis Codes** *List\<string\>*  
 List of strings, these are input manager codes that are tracked for inputs along the X axis.
-- **Y axis Codes** *List\<string\>*  
+- *public* **Y axis Codes** *List\<string\>*  
 List of strings, these are input manager codes that are tracked for inputs along the Y axis.  
 
 ## Developer Notes

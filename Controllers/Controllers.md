@@ -9,14 +9,14 @@ The package includes the following controllers:
 ## 2D Controllers
 These controllers are meant to be used within 2D space.
 
-[Platformer 2D](platformer2d)
+[Platformer 2D](platformer2d)  
 [Top Down Controller](top_down_controller)
 
 ## 3D Controllers
 These controllers are meant to be used within 3D space.
 
-[Drone Controller](drone_controller)
-[Platformer 3D Character Controller](platformer3d_character_controller)
+[Drone Controller](drone_controller)  
+[Platformer 3D Character Controller](platformer3d_character_controller)  
 [Platformer 3D Rigidbody](platformer3d_rigidbody)
 
 <!--- links -->
