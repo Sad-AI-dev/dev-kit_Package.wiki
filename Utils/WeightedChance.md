@@ -1,21 +1,17 @@
-### [found in: Utils](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Utils.md)
-## Weighted Chance
+*class in: [Utils](utils)**
+
+# Weighted Chance
 A class for handling weighted random chances.  
-Each option in weighted chance has the following features:  
 
-- **option** *T*  
-The option to be returned when entry is chosen.
+## Properties
 
-- **chance** *float*  
-The comparative chance of option being chosen.  
-Example: entry 1 with chance = 3, and entry 2 with chance = 1. In this example, entry 1 would have a 75% chance of being chosen and entry 2 would have a 25% chance.
+- *public* **Chances** *List\<WeightedOption\>*  
+The list containing all the options the class may choose from.
 
-It has the following features:  
+- *public* **Count** *int*  
+The amount of options in the chances list. Cannot be set.
 
-- **Count** *int*  
-The amount of options.
-
-It has the following functions:
+## Public Methods
 
 - **GetRandomEntry**() returns *T*  
 Returns random entry from *chances* using weighted chance.  
@@ -41,3 +37,14 @@ Adds a new option to the list.
 
 - **RemoveOption**(option *WeightedOption*)
 Removes an option from the list.
+
+## Data Types
+### Weighted Option
+Each option in weighted chance has the following features:  
+
+- **option** *T*  
+The option to be returned when entry is chosen.
+
+- **chance** *float*  
+The comparative chance of option being chosen.  
+Example: entry 1 with chance = 3, and entry 2 with chance = 1. In this example, entry 1 would have a 75% chance of being chosen and entry 2 would have a 25% chance.

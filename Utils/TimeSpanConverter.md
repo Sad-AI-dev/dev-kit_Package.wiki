@@ -1,7 +1,9 @@
-### [found in: Utils](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Utils.md)
-## TimeSpan Converter
-A static util for converting time representing *float* values to formatted *string* values.  
-It has the following functions:
+*class in: [Utils](utils)*
+
+# TimeSpan Converter
+A static util class for converting time representing *float* values to formatted *string* values.  
+
+## Public Methods
 
 - **SecondsToTimeSpan**(seconds *float*) returns *TimeSpan*  
 Returns *seconds* as a *TimeSpan*.

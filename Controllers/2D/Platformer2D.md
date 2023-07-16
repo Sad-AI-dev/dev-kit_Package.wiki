@@ -42,6 +42,3 @@ Used to start a jump, recommended to be bound to an OnButtonDown event.
 
 - **EndJump**()  
 Used to end a jump. Activates the fall grav. Recommended to be bound to an OnButtonUp event.
-
-<!--- Links -->
-[controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers

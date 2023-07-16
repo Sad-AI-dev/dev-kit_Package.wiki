@@ -1,8 +1,11 @@
-### [found in: HealthManagerSystem](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Systems/HealthManager/HealthManagerSystem.md)
-## Health Bar
+*class in: [Health Manager System](healthManagerSystem) /*
+ *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
+
+# Health Bar
 An abstract class for showing changes in health.  
 To create a custom HealthBar, create a script that inherits from this class.  
-It has the following functions:
+
+## Public Methods
 
 **UpdateHealthBar**(percentage *float*)  
 An abstract function to be overwritten.  

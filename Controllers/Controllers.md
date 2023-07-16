@@ -4,19 +4,17 @@ Controllers contains scripts that form the basics for player movement, as well a
 The package includes the following controllers:  
 
 ## Input Reciever
-[Universal Input Reciever](UniversalInputReceiver)
+[Universal Input Reciever](universalInputReceiver)
 
 ## 2D Controllers
 These controllers are meant to be used within 2D space.
 
-[Platformer 2D](platformer2d)  
-[Top Down Controller](topdowncontroller)
+[Platformer 2D](platformer2D)  
+[Top Down Controller](topDownController)
 
 ## 3D Controllers
 These controllers are meant to be used within 3D space.
 
-[Drone Controller](dronecontroller)  
-[Platformer 3D Character Controller](platformer3dcharactercontroller)  
-[Platformer 3D Rigidbody](platformer3drigidbody)
-
-<!--- links -->
+[Drone Controller](droneController)  
+[Platformer 3D Character Controller](platformer3DCharacterController)  
+[Platformer 3D Rigidbody](platformer3DRigidbody)

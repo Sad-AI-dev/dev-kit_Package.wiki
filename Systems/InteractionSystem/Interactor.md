@@ -1,15 +1,18 @@
-### [found in: Interaction System](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Systems/InteractionSystem/InteractionSystem.md)
-## Interactor
-The interactor script can be attached to the object in order to allow it to interact.  
-It has the following features:
+*class in: [Interactable System](interactableSystem) /*
+ *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
 
-- **On Can Interact** *UnityEvent*  
+# Interactor
+The interactor script can be attached to the object in order to allow it to interact.  
+
+## Properties
+
+- *public* **On Can Interact** *UnityEvent*  
 Event is Invoked when the interactor encounters an interactable and no other interactables are in range.
 
-- **On Stop Can Intreact** *UnityEvent*  
+- *public* **On Stop Can Intreact** *UnityEvent*  
 Event is Invoked when the interactor moves out of range from an interactable and no other interactables are in range.
 
-It has the following functions:
+## Public Methods
 
 -**TryInteract**()  
 Used to interact with a nearby *Interactable*.

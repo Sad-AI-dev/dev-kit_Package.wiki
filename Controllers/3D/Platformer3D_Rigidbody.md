@@ -33,6 +33,3 @@ Used to set which direction the controller should move in. The x value represent
 
 - **Jump**()  
 Used to jump. Internally checks if controller is allowed to jump.
-
-<!--- links -->
-[controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers

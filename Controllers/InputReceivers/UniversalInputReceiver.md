@@ -90,6 +90,3 @@ List of strings, these are input manager codes that are tracked for inputs along
 Due to the nature of tracking multiple inputs at a time, some compromises were made:  
 For button inputs, *on button down* and *on button up* can both be Invoked once per frame.  
 For axis inputs and directional inputs, when multiple changes are detected on an axis, the input furthest from neutral (0) will be used.
-
-<!--- links -->
-[controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers

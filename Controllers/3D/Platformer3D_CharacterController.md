@@ -32,6 +32,3 @@ Used to set which direction the controller should move in.
 
 - **Jump**()  
 Used to jump. Checks internally if controller is allowed to jump.
-
-<!--- links -->
-[controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers

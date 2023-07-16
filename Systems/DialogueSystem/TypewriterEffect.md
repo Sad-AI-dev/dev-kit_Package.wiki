@@ -1,15 +1,24 @@
-### [found in: Dialogue System](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Systems/DialogueSystem/DialogueSystem.md)
-## Typewriter Effect
-The typewriter effect script handles the display effect, which displays each character in order, for the dialogue text.  
-It has the following features:
+*class in: [Dialogue System](dialogueSystem) /*
+ *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
 
-- **Delay** *float*  
+# Typewriter Effect
+The typewriter effect script handles the display effect, which displays each character in order, for the dialogue text.  
+
+## Properties
+
+- *private* **Delay** *float*  
 The delay in seconds between each character being displayed.
 
-- **Punctuations** *List\<Punctuation\>*  
-The punctuations list controls additionals delays for specific characters.  
-It has the following elements:
-    - **Punctuations** *List\<char\>*  
-    Holds the characters that should trigger the additional delay.
-    - **Wait Time** *float*  
-    The additional time that should be waited when the punctuation is encountered.
+- *private* **Punctuations** *List\<Punctuation\>*  
+The punctuations list controls additionals delays for specific characters.
+
+## Data Types
+### Punctuation
+Stores the data for additional delays for a specific character.
+It has the following properties:  
+
+- *public* **Punctuations** *List\<char\>*  
+Holds the characters that should trigger the additional delay.
+
+- *public* **Wait Time** *float*  
+The additional time that should be waited when the punctuation is encountered.

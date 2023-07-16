@@ -1,8 +1,9 @@
-### [found in: Utils](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Utils.md)
-## Look At 2D
+*class in: [Utils](utils)*
+
+# Look At 2D
 LookAt2D is a class that handles looking towards objects in 2D space, it also supports looking towards UI elements and looking towards the mouse.
 
-To utilize this class, use the following functions:  
+## Public Methods
 
 - **LookAtTransform**(target *Transform*, lookAt *Vector3*) returns *Quaternion*  
 Returns rotation where *target* transform's x positive looks towards *lookAt* position.  

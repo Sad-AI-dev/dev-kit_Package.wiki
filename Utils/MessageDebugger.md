@@ -1,8 +1,10 @@
-### [found in: Utils](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Utils.md)
-## Class Name
-## Message Debugger
+*class in: [Utils](utils) /*
+ *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
+
+# Message Debugger
 A class for debugging, particularly usefull for debugging UnityEvents.  
-It has the following functions:
+
+## Public Methods
 
 - **DebugMessage**(msg *string*)  
 Debugs the *msg*.  

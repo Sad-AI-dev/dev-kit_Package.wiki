@@ -3,9 +3,156 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.33516.290
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{2C4CFF56-5EB1-4687-9984-65C88835A988}"
+	ProjectSection(SolutionItems) = preProject
+		..\UnityDevKit_Library\DevKit_Library\Packages\com.arvid-dev.dev-kit\Documentation\ClassTemplate.md = ..\UnityDevKit_Library\DevKit_Library\Packages\com.arvid-dev.dev-kit\Documentation\ClassTemplate.md
+		Home.md = Home.md
+		_Sidebar.md = _Sidebar.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Behaviours", "Behaviours", "{3C9EB97A-9615-48B4-B115-9FA56587522B}"
+	ProjectSection(SolutionItems) = preProject
+		Behaviours\Behaviours.md = Behaviours\Behaviours.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Controllers", "Controllers", "{B49DAC05-195F-4444-A11E-3231BF50E019}"
+	ProjectSection(SolutionItems) = preProject
+		Controllers\Controllers.md = Controllers\Controllers.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Systems", "Systems", "{48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\Systems.md = Systems\Systems.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Utils", "Utils", "{82D45705-A987-4E39-AEA5-23B24BC4E0C6}"
+	ProjectSection(SolutionItems) = preProject
+		Utils\BehaviourPool.md = Utils\BehaviourPool.md
+		Utils\CollectionUtils.md = Utils\CollectionUtils.md
+		Utils\LookAt2D.md = Utils\LookAt2D.md
+		Utils\MessageDebugger.md = Utils\MessageDebugger.md
+		Utils\OptionPicker.md = Utils\OptionPicker.md
+		Utils\TimeSpanConverter.md = Utils\TimeSpanConverter.md
+		Utils\UnityDictionary.md = Utils\UnityDictionary.md
+		Utils\Utils.md = Utils\Utils.md
+		Utils\WeightedChance.md = Utils\WeightedChance.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI_Behaviours", "UI_Behaviours", "{CF86032A-4186-4A77-8748-D92E1E85E02C}"
+	ProjectSection(SolutionItems) = preProject
+		Behaviours\UI_Behaviours\TextureScroller.md = Behaviours\UI_Behaviours\TextureScroller.md
+		Behaviours\UI_Behaviours\UIFader.md = Behaviours\UI_Behaviours\UIFader.md
+		Behaviours\UI_Behaviours\UIPathFollower.md = Behaviours\UI_Behaviours\UIPathFollower.md
+		Behaviours\UI_Behaviours\UIToggleMover.md = Behaviours\UI_Behaviours\UIToggleMover.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "World_Behaviours", "World_Behaviours", "{D1A4175E-9A31-4DA9-95E6-F285ABD40F40}"
+	ProjectSection(SolutionItems) = preProject
+		Behaviours\World_Behaviours\CameraShaker.md = Behaviours\World_Behaviours\CameraShaker.md
+		Behaviours\World_Behaviours\CostBasedActivator.md = Behaviours\World_Behaviours\CostBasedActivator.md
+		Behaviours\World_Behaviours\IntervalTimerManager.md = Behaviours\World_Behaviours\IntervalTimerManager.md
+		Behaviours\World_Behaviours\LifeTime.md = Behaviours\World_Behaviours\LifeTime.md
+		Behaviours\World_Behaviours\Mover.md = Behaviours\World_Behaviours\Mover.md
+		Behaviours\World_Behaviours\ObjectDetector.md = Behaviours\World_Behaviours\ObjectDetector.md
+		Behaviours\World_Behaviours\ObjectSpawner.md = Behaviours\World_Behaviours\ObjectSpawner.md
+		Behaviours\World_Behaviours\PathFollower.md = Behaviours\World_Behaviours\PathFollower.md
+		Behaviours\World_Behaviours\Rotator.md = Behaviours\World_Behaviours\Rotator.md
+		Behaviours\World_Behaviours\WaveContentSO.md = Behaviours\World_Behaviours\WaveContentSO.md
+		Behaviours\World_Behaviours\WaveSpawner.md = Behaviours\World_Behaviours\WaveSpawner.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "InputReceivers", "InputReceivers", "{05641351-8643-4A50-AF5D-D429E3E14239}"
+	ProjectSection(SolutionItems) = preProject
+		Controllers\InputReceivers\UniversalInputReceiver.md = Controllers\InputReceivers\UniversalInputReceiver.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2D", "2D", "{86331D6C-D373-4079-B177-CD8C6921AD0E}"
+	ProjectSection(SolutionItems) = preProject
+		Controllers\2D\Platformer2D.md = Controllers\2D\Platformer2D.md
+		Controllers\2D\TopDownController.md = Controllers\2D\TopDownController.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3D", "3D", "{93A8B0C7-2BF3-4121-ACCE-117A17498440}"
+	ProjectSection(SolutionItems) = preProject
+		Controllers\3D\DroneController.md = Controllers\3D\DroneController.md
+		Controllers\3D\Platformer3D_CharacterController.md = Controllers\3D\Platformer3D_CharacterController.md
+		Controllers\3D\Platformer3D_Rigidbody.md = Controllers\3D\Platformer3D_Rigidbody.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DialogueSystem", "DialogueSystem", "{E54178A7-108E-4670-9C96-B5BC4F90E7CB}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\DialogueSystem\DialogueActivator.md = Systems\DialogueSystem\DialogueActivator.md
+		Systems\DialogueSystem\DialogueData.md = Systems\DialogueSystem\DialogueData.md
+		Systems\DialogueSystem\DialogueResponseEvents.md = Systems\DialogueSystem\DialogueResponseEvents.md
+		Systems\DialogueSystem\DialogueSystem.md = Systems\DialogueSystem\DialogueSystem.md
+		Systems\DialogueSystem\DialogueUI.md = Systems\DialogueSystem\DialogueUI.md
+		Systems\DialogueSystem\Response.md = Systems\DialogueSystem\Response.md
+		Systems\DialogueSystem\ResponseEvent.md = Systems\DialogueSystem\ResponseEvent.md
+		Systems\DialogueSystem\ResponseHandler.md = Systems\DialogueSystem\ResponseHandler.md
+		Systems\DialogueSystem\TypewriterEffect.md = Systems\DialogueSystem\TypewriterEffect.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "HealthManager", "HealthManager", "{72686BDB-AE43-463D-8A86-54D20B68141A}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\HealthManager\HealthManager.md = Systems\HealthManager\HealthManager.md
+		Systems\HealthManager\HealthManagerSystem.md = Systems\HealthManager\HealthManagerSystem.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "InteractionSystem", "InteractionSystem", "{BDEFCFD8-ED57-4658-82BA-A89F37389F20}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\InteractionSystem\Interactable.md = Systems\InteractionSystem\Interactable.md
+		Systems\InteractionSystem\InteractionSystem.md = Systems\InteractionSystem\InteractionSystem.md
+		Systems\InteractionSystem\Interactor.md = Systems\InteractionSystem\Interactor.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Inventory", "Inventory", "{FDDDBAD1-312B-49AA-8050-373BA07690B9}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\Inventory\SimpleInventory.md = Systems\Inventory\SimpleInventory.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RecipeSystem", "RecipeSystem", "{6E5A1EC9-55EE-4EEA-8EFF-30BD015458EC}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\RecipeSystem\RecipeProcessor.md = Systems\RecipeSystem\RecipeProcessor.md
+		Systems\RecipeSystem\RecipeSO.md = Systems\RecipeSystem\RecipeSO.md
+		Systems\RecipeSystem\RecipeSystem.md = Systems\RecipeSystem\RecipeSystem.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SoundSystems", "SoundSystems", "{BBDB3D3B-96A0-4892-9C68-16B7AE9D6E9B}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\SoundSystems\AudioManager.md = Systems\SoundSystems\AudioManager.md
+		Systems\SoundSystems\MusicManager.md = Systems\SoundSystems\MusicManager.md
+		Systems\SoundSystems\Sound.md = Systems\SoundSystems\Sound.md
+		Systems\SoundSystems\SoundSystems.md = Systems\SoundSystems\SoundSystems.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "HealthBar", "HealthBar", "{B56DFB87-A3BE-4971-9EA5-4F0378E29BC2}"
+	ProjectSection(SolutionItems) = preProject
+		Systems\HealthManager\HealthBar\HealthBar.md = Systems\HealthManager\HealthBar\HealthBar.md
+		Systems\HealthManager\HealthBar\SliderHealthBar.md = Systems\HealthManager\HealthBar\SliderHealthBar.md
+		Systems\HealthManager\HealthBar\TransformHealthBar.md = Systems\HealthManager\HealthBar\TransformHealthBar.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3C9EB97A-9615-48B4-B115-9FA56587522B} = {2C4CFF56-5EB1-4687-9984-65C88835A988}
+		{B49DAC05-195F-4444-A11E-3231BF50E019} = {2C4CFF56-5EB1-4687-9984-65C88835A988}
+		{48359FEC-2EBD-4D29-BE28-FEAEC85A67B9} = {2C4CFF56-5EB1-4687-9984-65C88835A988}
+		{82D45705-A987-4E39-AEA5-23B24BC4E0C6} = {2C4CFF56-5EB1-4687-9984-65C88835A988}
+		{CF86032A-4186-4A77-8748-D92E1E85E02C} = {3C9EB97A-9615-48B4-B115-9FA56587522B}
+		{D1A4175E-9A31-4DA9-95E6-F285ABD40F40} = {3C9EB97A-9615-48B4-B115-9FA56587522B}
+		{05641351-8643-4A50-AF5D-D429E3E14239} = {B49DAC05-195F-4444-A11E-3231BF50E019}
+		{86331D6C-D373-4079-B177-CD8C6921AD0E} = {B49DAC05-195F-4444-A11E-3231BF50E019}
+		{93A8B0C7-2BF3-4121-ACCE-117A17498440} = {B49DAC05-195F-4444-A11E-3231BF50E019}
+		{E54178A7-108E-4670-9C96-B5BC4F90E7CB} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
+		{72686BDB-AE43-463D-8A86-54D20B68141A} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
+		{BDEFCFD8-ED57-4658-82BA-A89F37389F20} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
+		{FDDDBAD1-312B-49AA-8050-373BA07690B9} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
+		{6E5A1EC9-55EE-4EEA-8EFF-30BD015458EC} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
+		{BBDB3D3B-96A0-4892-9C68-16B7AE9D6E9B} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
+		{B56DFB87-A3BE-4971-9EA5-4F0378E29BC2} = {72686BDB-AE43-463D-8A86-54D20B68141A}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D2A6DFBD-EEA9-4DF6-8386-F5650B260F44}

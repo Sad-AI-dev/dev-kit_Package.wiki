@@ -31,6 +31,3 @@ Used to set which direction the controller should move in on the horizontal axis
 
 - **SetVerMoveDir**(dir *float*)  
 used to set which direction the controller should move in on the vertical axis. A negative value represents down and a postive value represents up.
-
-<!--- Links -->
-[controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers

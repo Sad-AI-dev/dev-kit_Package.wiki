@@ -24,6 +24,3 @@ Determines the way movement is handled. Has 3 modes:
 
 - **SetMoveDir**(input *Vector2*)  
 Used to set which direction the controller should move in.
-
-<!--- Links -->
-[controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers

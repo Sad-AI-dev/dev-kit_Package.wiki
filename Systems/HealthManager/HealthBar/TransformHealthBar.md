@@ -1,19 +1,22 @@
-### [found in: HealthManagerSystem](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Systems/HealthManager/HealthManagerSystem.md)
-## Transform Health Bar
-Inherits from the Health Bar class. Displays health by scaling a Transform.  
-It has the following features:
+*class in: [Health Manager System](healthManagerSystem) /*
+ *Inherits from: [Health Bar](healthBar)*
 
-- **Target Transform** *Transform*  
+# Transform Health Bar
+Inherits from the Health Bar class. Displays health by scaling a Transform.  
+
+## Properties
+
+- *public* **Target Transform** *Transform*  
 Transform to be scaled.  
 If left empty, current transform will be used.
 
-- **scaleX** *bool*  
+- *private* **scaleX** *bool*  
 If set to *true*, scales the *targetTransform* over the x-axis.
 
-- **scaleY** *bool*  
+- *private* **scaleY** *bool*  
 If set to *true*, scales the *targetTransform* over the Y-axis.
 
-- **scaleZ** *bool*  
+- *private* **scaleZ** *bool*  
 If set to *true*, scales the *targetTransform* over the Z-axis.
 
 It has the following functions:

@@ -1,14 +1,16 @@
-### [found in: Systems](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Systems.md)
-## Simple Inventory
-The Simple Inventory system can keep track of gaining and using items and keeps track of item counts. 
-The system has no build in visuals. 
-The simple inventory is not a Monobehaviour, to use it, add it as a variable to a different Monobehaviour.  
-It has the following features:
+*class in: [Systems](systems)*
 
-- **inventory** *UnityDictionary*  
+# Simple Inventory
+The Simple Inventory system can keep track of gaining and using items and keeps track of item counts. 
+The system has no build-in visuals. 
+The simple inventory is not a Monobehaviour, to use it, add it as a variable to a different Monobehaviour.  
+
+## Properties
+
+- *public* **inventory** *UnityDictionary*  
 Dictionary of every item and their respective count.
 
-It has the following functions:
+## Public Methods
 
 - **UseItem**(item *T*, count *int*(optional)) returns *bool*  
 This function is used to remove items from the inventory.  
