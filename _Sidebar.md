@@ -87,6 +87,7 @@
 [home]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Home
 
 <!--- Controllers -->
+[controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers
 [universal_input_receiver]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/UniversalInputReceiver
 [platformer2d]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Platformer2D
 [top_down_controller]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/TopDownController
