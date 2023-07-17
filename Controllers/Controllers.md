@@ -16,5 +16,5 @@ These controllers are meant to be used within 2D space.
 These controllers are meant to be used within 3D space.
 
 [Drone Controller](droneController)  
-[Platformer 3D Character Controller](platformer3DCharacterController)  
-[Platformer 3D Rigidbody](platformer3DRigidbody)
+[Platformer 3D Character Controller](platformer3D_CharacterController)  
+[Platformer 3D Rigidbody](platformer3D_Rigidbody)

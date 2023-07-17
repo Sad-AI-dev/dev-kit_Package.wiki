@@ -30,7 +30,7 @@ Shows if the behaviours is currently spawning a wave. Cannot be set.
 ## Editor Properties
 The following features are to speed up development and don't influence the functionality of the behaviour in any way.
 
-- *private* **Point Holder** *Transform*
+- *private* **Point Holder** *Transform*  
 Used for the auto compile featuer. The auto compile feature takes every direct child under this transform and adds them to the spawn points list.
 
 - ***Refresh Spawn Points*** *Inspector Button*  

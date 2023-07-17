@@ -17,11 +17,11 @@ Because this is a dictionary, each *Key* must be unique. Each *Key* is associate
     
 ## Public Methods
 
-- **Play**(name *string*)
+- **Play**(name *string*)  
 Looks for a sound in the *Sounds* dictionary with a key that matches *name*, if one is found, it is played.  
 If no sound is found, an error will be thrown.
 
-- **PlayOneShot**(name *string*)
+- **PlayOneShot**(name *string*)  
 Looks for a sound in the *Sounds* dictionary with a key that matches *name*, if one is found, it is played as a oneshot.  
 If no sound is found, an error will be thrown.  
 Use this function to prevent audio clipping.

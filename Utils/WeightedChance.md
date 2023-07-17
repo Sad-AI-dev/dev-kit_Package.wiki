@@ -1,4 +1,4 @@
-*class in: [Utils](utils)**
+*class in: [Utils](utils)*
 
 # Weighted Chance
 A class for handling weighted random chances.  
@@ -35,7 +35,7 @@ Returns the entry at *index*.
 - **AddOption**(option *WeightedOption*)  
 Adds a new option to the list.
 
-- **RemoveOption**(option *WeightedOption*)
+- **RemoveOption**(option *WeightedOption*)  
 Removes an option from the list.
 
 ## Data Types

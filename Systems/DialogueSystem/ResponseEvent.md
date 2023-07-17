@@ -5,5 +5,5 @@ Holds data for when a response is chosen.
 
 ## Properties
 
-- *public* **On Response** *UnityEvent*
+- *public* **On Response** *UnityEvent*  
 Event which is invoked when the associated response is chosen.

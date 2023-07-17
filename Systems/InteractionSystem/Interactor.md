@@ -1,4 +1,4 @@
-*class in: [Interactable System](interactableSystem) /*
+*class in: [Interaction System](interactionSystem) /*
  *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
 
 # Interactor

@@ -10,5 +10,5 @@ A class for debugging, particularly usefull for debugging UnityEvents.
 Debugs the *msg*.  
 Has various varients that allow for value debugging. It is suggested to use these with *Dynamic Variable* in Unity Events.
 
-- **DebugMessageGeneric**(T *input*)
+- **DebugMessageGeneric**(T *input*)  
 Debugs the value of *input* using *ToString()*.

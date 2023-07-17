@@ -15,7 +15,7 @@ List of all timers managed by this behaviour.
 Activates the timer with *Key* *timerName* and returns the activated *Coroutine*.  
 If no timer with *Key* *timerName* is found, throws warning and returns *null*.
 
-- **ActivateTimer**(timer *IntervalTimer*) returns *Coroutine*
+- **ActivateTimer**(timer *IntervalTimer*) returns *Coroutine*  
 Activates the *timer* and returns the activated *Coroutine.*
 
 - **GetTimer**(timerName *string*) returns *IntervalTimer*  
@@ -51,5 +51,5 @@ Only used when *Timer Length Mode* is set to *Random*. The maximum time in secon
 
 - *public* **On Timer Activated** *UnityEvent*  
 The event that is invoked when the timer expires.
-- *public* **On Timer Ended** *UnityEvent*
+- *public* **On Timer Ended** *UnityEvent*  
 This event is invoked when the timer finished repeating for the last time.

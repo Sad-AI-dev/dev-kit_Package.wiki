@@ -14,7 +14,7 @@ Dictates how fast the controller slows down.
 - *private* **Facing Left** *bool*  
 Determines which way the controller is facing, can be used to set the starting facing direction.  
 Use *IsFacingLeft* to check if controller is facing left.
-- *public* **Is Facing Left** *bool*
+- *public* **Is Facing Left** *bool*  
 Get only. Returns if the controller is facing left.
 
 - *public* **Jump Height** *float*  

@@ -67,14 +67,7 @@ Determines the maximum percent of budget to be saved for next time when save fea
 
 - **Options** *List\<Option\>*  
 The list of options that the behaviour can 'purchase' from.  
-Other scripts cannot interface with this list, use the *AddOption* and *RemoveOption* functions instead.  
-Each *Option* has the following features:
-    - *public* **Name** *string*  
-    The name of the option, only used for organizational purposes.
-    - *public* **Price** *int*  
-    The amount of budget it costs for the behaviour to 'purchase' this option.
-    - *public* **On Select** *UnityEvent*  
-    The event that is invoked when the option is 'purchased'.
+Other scripts cannot interface with this list, use the *AddOption* and *RemoveOption* functions instead.
 
 ## Public Methods
 
@@ -95,3 +88,17 @@ Adds an option to the *Options* list.
 Attempts to remove an option from the *Options* list.  
 Returns *true* is a matching option was found and removed.  
 Returns *false* if no matching option was found.
+
+## Data Types
+### Option
+The Option class holds information related to a specific option that the behaviour may "purchase".
+Each *Option* has the following properties:
+
+- *public* **Name** *string*  
+The name of the option, only used for organizational purposes.
+
+- *public* **Price** *int*  
+The amount of budget it costs for the behaviour to 'purchase' this option.
+
+- *public* **On Select** *UnityEvent*  
+The event that is invoked when the option is 'purchased'.

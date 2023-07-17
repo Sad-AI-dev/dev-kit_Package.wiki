@@ -19,7 +19,7 @@ If set to *true*, scales the *targetTransform* over the Y-axis.
 - *private* **scaleZ** *bool*  
 If set to *true*, scales the *targetTransform* over the Z-axis.
 
-It has the following functions:
+## Public Methods
 
 **UpdateHealthBar**(percentage *float*)  
 An abstract function to be overwritten.  

@@ -1,4 +1,4 @@
-*[Systems](systems)*
+*System in: [Systems](systems)*
 
 # Dialogue System
 The Dialogue System allows for simple branching dialogue scripted using scriptable objects. 
@@ -10,11 +10,11 @@ more details can be found under the features section of the Dialogue UI script a
 
 The System has the Following scripts:
 
-[Dialogue Activator](dialogueActivator)
-[Dialogue Data](dialogueData)
-[Dialogue Response Events](dialogueResponseEvents)
-[Dialogue UI](dialogueUI)
-[Response](response)
-[Response Event](responseEvent)
-[Response Handler](responseHandler)
-[Typewriter Effect](typewriterEffect)
+[Dialogue Activator](dialogueActivator)  
+[Dialogue Data](dialogueData)  
+[Dialogue Response Events](dialogueResponseEvents)  
+[Dialogue UI](dialogueUI)  
+[Response](response)  
+[Response Event](responseEvent)  
+[Response Handler](responseHandler)  
+[Typewriter Effect](typewriterEffect)  

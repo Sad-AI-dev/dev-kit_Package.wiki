@@ -16,7 +16,7 @@ when *Startmove* is Invoked, has the following options:
     - *Cycle*: the object stops after reaching the final point along the path.
     - *Continuous*: the object never stops unless *StopMove* is Invoked.
     
-- *public* **Loop Mode** *enum*
+- *public* **Loop Mode** *enum*  
 Dictates how the object behaves after reaching the final point along the path, has the following options:
     - *Reset*: the object is teleported back to the first point.
     - *Loop*: the object travels back to the first point.
@@ -40,7 +40,7 @@ A list that holds the points that make up the path that the object will follow.
 ## Editor Properties
 The following features are to speed up development and don't influence the functionality of the behaviour in any way.
 
-- *private* **Path Holder** *Transform*
+- *private* **Path Holder** *Transform*  
 Used for the auto compile feature. The auto compile feature takes every direct child under this transform and adds them to the path list.
 
 - ***Refresh Path Points*** *Inspector Button*  

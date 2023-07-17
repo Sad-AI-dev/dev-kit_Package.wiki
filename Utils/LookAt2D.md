@@ -21,7 +21,7 @@ Example code:
 transform.rotation = LookAt2D.LookAtMouse(transform);
 ```
 
-- **LookAtRectTransform**(target *Transform*, lookAt *RectTransform*, targetCamera* *Camera*(optional)) return *Quaternion*  
+- **LookAtRectTransform**(target *Transform*, lookAt *RectTransform*, targetCamera *Camera*(optional)) return *Quaternion*  
 Returns rotation where *target* transform's x positive looks towards *lookAt* rect transform.  
 TargetCamera is the camera through which the rect transform position in world space is determinded, if left empty, Camera.main will be used.  
 Example code:  
