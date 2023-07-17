@@ -14,7 +14,7 @@ The categories are defined as such:
 
 The package's scripts can be found in these categories:
 
-### [Controllers](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Controllers.md)
-### [Behaviours](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Behaviours.md)
-### [Systems](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Systems.md)
-### [Utils](https://github.com/Sad-AI-dev/dev-kit_Package/blob/main/Documentation/SubPages/Utils.md)
+### [Controllers](controllers)
+### [Behaviours](behaviours)
+### [Systems](systems)
+### [Utils](utils)
