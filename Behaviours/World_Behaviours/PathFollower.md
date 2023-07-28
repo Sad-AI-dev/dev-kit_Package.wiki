@@ -21,15 +21,15 @@ Dictates how the object behaves after reaching the final point along the path, h
     - *Reset*: the object is teleported back to the first point.
     - *Loop*: the object travels back to the first point.
     - *Bounce*: the object travels back through the path in reverse order.
-    
-- *private* **Rotate Speed** *float*  
-Determines how fast the object rotates to the target rotation.
 
 - *public* **Rotate Mode** *enum*  
 Dictates how rotation is handles while following the path, has the following options:
     - *None*: the object will not be rotated.
     - *Look_ahead*: the object will look towards the next point in the path.
     - *Use_point_rotation*: the object will look towards the rotation of the next point in the path.
+
+- *private* **Rotate Speed** *float*  
+Determines how fast the object rotates to the target rotation.
     
 - *private* **Move on Start** *bool*  
 When set to true, the object will start following the path when *Start* is Invoked. When false, this does nothing.

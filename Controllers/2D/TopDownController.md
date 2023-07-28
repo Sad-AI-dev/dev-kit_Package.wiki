@@ -15,8 +15,7 @@ Dictates how fast the controller reached top speed.
 Event that is invoked when the move direction chances, passes Vector2 move direction as a parameter.
 
 - *public* **Mode** *enum*  
-Determines the way movement is handled. Has 3 modes:
-    - *Set Position*: Directly sets the position of the controller.
+Determines the way movement is handled. Has 2 modes:
     - *Set Velocity*: Directly sets the velocity of the rigidbody2D attached to the object.
     - *Use Force*: Uses the AddForce function on the rigidbody2D attached to the object.
     

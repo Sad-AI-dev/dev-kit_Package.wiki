@@ -75,6 +75,7 @@
 
 - [Behaviour Pool][behaviour_pool]
 - [Collection Utils][collection_utils]
+- [Hide If Attribute][hide_if_attribute]
 - [Look At 2D][look_at_2d]
 - [Message Debugger][message_debugger]
 - [Option Picker][option_picker]
@@ -152,6 +153,7 @@
 [utils]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Utils
 [behaviour_pool]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/BehaviourPool
 [collection_utils]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/CollectionUtils
+[hide_if_attribute]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/HideIfAttribute
 [look_at_2d]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/LookAt2D
 [message_debugger]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/MessageDebugger
 [option_picker]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/OptionPicker

@@ -42,7 +42,13 @@ Determines how the save feature is activated. Has the following options:
     - Random: save feature will randomly be activated.
     - Interval: save feature will be activated once per set interval.
     - Interval_Random: similar to 'Interval', but interval time is randomly picked."
-    
+
+- *public* **Min Save Percent** *float*  
+Determines the minimum percent of budget to be saved for next time when save feature is activated.
+
+- *public* **Max Save Percent** *float*  
+Determines the maximum percent of budget to be saved for next time when save feature is activated.
+
 - *public* **Save Chance** *float*  
 Only used when 'Save Mode' is set to *Random*.  
 Determines the chance for the save behaviour to activate, in percentage.
@@ -58,12 +64,6 @@ Determines the minimum value the interval can be (inclusive).
 - *public* **Max Rand Interval** *int*  
 Only used when *Save Mode* is set to *Interval_Random*.  
 Determines the maximum value the interval can be (inclusive).
-
-- *public* **Min Save Percent** *float*  
-Determines the minimum percent of budget to be saved for next time when save feature is activated.
-
-- *public* **Max Save Percent** *float*  
-Determines the maximum percent of budget to be saved for next time when save feature is activated.
 
 - **Options** *List\<Option\>*  
 The list of options that the behaviour can 'purchase' from.  

@@ -6,6 +6,7 @@ The package includes the following Utils:
 
 [Behaviour Pool](behaviourPool)  
 [Collection Utils](collectionUtils)  
+[Hide If Attribute](hideIfAttribute)  
 [Look At 2D](lookAt2D)  
 [Message Debugger](messageDebugger)  
 [Option Picker](optionPicker)  

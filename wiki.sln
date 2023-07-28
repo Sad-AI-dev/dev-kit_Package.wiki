@@ -5,7 +5,7 @@ VisualStudioVersion = 17.5.33516.290
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{2C4CFF56-5EB1-4687-9984-65C88835A988}"
 	ProjectSection(SolutionItems) = preProject
-		..\UnityDevKit_Library\DevKit_Library\Packages\com.arvid-dev.dev-kit\Documentation\ClassTemplate.md = ..\UnityDevKit_Library\DevKit_Library\Packages\com.arvid-dev.dev-kit\Documentation\ClassTemplate.md
+		ClassTemplate.md = ClassTemplate.md
 		Home.md = Home.md
 		_Sidebar.md = _Sidebar.md
 	EndProjectSection
@@ -29,6 +29,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Utils", "Utils", "{82D45705
 	ProjectSection(SolutionItems) = preProject
 		Utils\BehaviourPool.md = Utils\BehaviourPool.md
 		Utils\CollectionUtils.md = Utils\CollectionUtils.md
+		HideIfAttribute.md = HideIfAttribute.md
 		Utils\LookAt2D.md = Utils\LookAt2D.md
 		Utils\MessageDebugger.md = Utils\MessageDebugger.md
 		Utils\OptionPicker.md = Utils\OptionPicker.md

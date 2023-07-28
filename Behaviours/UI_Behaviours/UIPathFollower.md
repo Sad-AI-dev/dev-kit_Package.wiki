@@ -6,6 +6,9 @@ The UI Path Follower moves the rect transform along a predefined list of rect tr
 
 ## Properties
 
+- *private* **Move on Start** *bool*  
+When set to true, the object will start following the path when *Start* is Invoked. When false, this does nothing.
+
 - *public* **Move Speed** *float*  
 Determines how fast the rect transform travels along the path.
 
@@ -21,9 +24,6 @@ Dictates how the object behaves after reaching the final point along the path, h
     - *Reset*: the object is teleported back to the first point.
     - *Loop*: the object travels back to the first point.
     - *Bounce*: the object travels back through the path in reverse order.
-    
-- *private* **Move on Start** *bool*  
-When set to true, the object will start following the path when *Start* is Invoked. When false, this does nothing.
 
 - *public* **Path** *List\<Path Point\>*  
 A list that holds the points that make up the path that the object will follow. 
