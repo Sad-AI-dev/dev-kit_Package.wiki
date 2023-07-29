@@ -44,3 +44,8 @@ public class MyClass : MonoBehaviour {
 	public bool isHidden => hideState == MyEnum.hide;
 }
 ```
+
+## Developer Notes
+There are a few unintented interactions that may occur when using the Hide If Attribute.  
+One of the known examples is when the attribute is used on a collection field, such as an *Array* or *List*.  
+Elements within a collection field should behave as expected, with the exception of collection fields, as mentioned above.
