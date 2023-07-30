@@ -3,7 +3,7 @@
 # Behaviour Pool
 A class for managing a reusable pool of MonoBehaviours.  
 To mark a MonoBehaviour ready to be reused, the GameObject the MonoBehviour is attached to must be set to inactive, like this:
-```
+```cs
 myBehaviour.gameObject.SetActive(false);
 ```
 

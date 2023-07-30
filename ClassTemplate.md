@@ -9,6 +9,9 @@ Short Description.
 - *private/public* **variable name** *type*  
 Description.
 
+### Property Category
+Short description.
+
 - *private/public* **enum name** *enum*
 Description.
 It has [num] modes:

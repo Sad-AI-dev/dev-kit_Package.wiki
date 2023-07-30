@@ -5,7 +5,7 @@ A class for handling weighted random chances.
 
 ## Properties
 
-- *public* **Chances** *List\<WeightedOption\>*  
+- *private* **Options** *List\<WeightedOption\>*  
 The list containing all the options the class may choose from.
 
 - *public* **Count** *int*  
@@ -17,7 +17,7 @@ The amount of options in the chances list. Cannot be set.
 Returns random entry from *chances* using weighted chance.  
 Retrun type is determined by class.  
 Example code:
-```
+```cs
 public class MyClass {
 
     public WeightedChance<string> chances;

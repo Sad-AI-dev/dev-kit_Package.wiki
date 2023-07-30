@@ -9,7 +9,7 @@ LookAt2D is a class that handles looking towards objects in 2D space, it also su
 Returns rotation where *target* transform's x positive looks towards *lookAt* position.  
 *lookAt* can also be a transform, in this case, the transform's position will be used.  
 Example code:
-```
+```cs
 transform.rotation = LookAt2D.LookAtTransform(transform, myVector3);
 ```
 
@@ -17,7 +17,7 @@ transform.rotation = LookAt2D.LookAtTransform(transform, myVector3);
 Returns rotation where *target* transform's x positive looks towards the mouse cursor.  
 TargetCamera is the camera through which the mouse position in world space is determined, if left empty, Camera.main will be used.  
 Example code:  
-```
+```cs
 transform.rotation = LookAt2D.LookAtMouse(transform);
 ```
 
@@ -25,6 +25,6 @@ transform.rotation = LookAt2D.LookAtMouse(transform);
 Returns rotation where *target* transform's x positive looks towards *lookAt* rect transform.  
 TargetCamera is the camera through which the rect transform position in world space is determinded, if left empty, Camera.main will be used.  
 Example code:  
-```
+```cs
 transform.rotation = LookAt2D.LookAtRectTransform(transform, myRectTransform);
 ```

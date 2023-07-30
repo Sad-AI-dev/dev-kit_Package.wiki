@@ -4,15 +4,15 @@
 A class that integrates the Dictionary class into the unity editor.  
 The class can be directly interfaced with, following the same patterns as the c# Dictionary class.  
 Some examples are:  
-```
-UnityDictionary<string, string> myUnityDict;
+```cs
+UnityDictionary<string, int> myUnityDict;
 //loop over dict
-foreach (KeyValuePair<string, string> pair in myUnityDict) {
+foreach (KeyValuePair<string, int> pair in myUnityDict) {
     //execute code per pair here
 }
 
 //get specific index
-string value = myUnityDict["myKey"];
+int value = myUnityDict["myKey"];
 ```
 
 ## Properties
