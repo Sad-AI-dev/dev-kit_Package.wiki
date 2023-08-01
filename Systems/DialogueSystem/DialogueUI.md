@@ -4,6 +4,8 @@
 # Dialogue UI
 The Dialogue UI is the cornerstone of the dialogue system, it handles the displaying of dialogue data to the UI and showing responses.  
 
+[[/Img/Systems/DialogueSystem/DialogueUIInspector.PNG]]
+
 ## Properties
 
 - *private* **Dialogue Box** *GameObject*  

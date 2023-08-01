@@ -4,6 +4,8 @@
 # Dialogue Activator
 The Dialogue Activator is used for starting a dialogue sequence.  
 
+[[/Img/Systems/DialogueSystem/DialogueActivatorInspector.PNG]]
+
 ## Properties
 
 - *private* **Data** *DialogueData*  

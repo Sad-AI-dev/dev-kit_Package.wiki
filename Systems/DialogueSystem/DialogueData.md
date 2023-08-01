@@ -4,6 +4,8 @@
 # Dialogue Data
 Dialogue Data is a scriptable object script that is the main method of creating content for the dialogue system.  
 
+[[/Img/Systems/DialogueSystem/DialogueDataInspector.PNG]]
+
 ## Properties
 
 - *private* **Dialogue** *List\<DialogueMessage\>*  

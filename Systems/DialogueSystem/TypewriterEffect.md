@@ -4,6 +4,8 @@
 # Typewriter Effect
 The typewriter effect script handles the display effect, which displays each character in order, for the dialogue text.  
 
+[[/Img/Systems/DialogueSystem/TypewriterEffectInspector.PNG]]
+
 ## Properties
 
 - *private* **Delay** *float*  

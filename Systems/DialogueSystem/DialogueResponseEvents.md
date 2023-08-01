@@ -4,6 +4,8 @@
 # Dialogue Response Events
 The dialogue response events script allows for triggering unity events based on the response chosen in a dialogue.  
 
+[[/Img/Systems/DialogueSystem/DialogueResponseEventsInspector.PNG]]
+
 ## Properties
 
 - *public* **Event Links** *List\<ResponseLink\>*

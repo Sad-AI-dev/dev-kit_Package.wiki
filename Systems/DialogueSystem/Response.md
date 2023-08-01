@@ -3,6 +3,8 @@
 # Response
 Holds data for a response.
 
+[[/Img/Systems/DialogueSystem/ResponseInspector.PNG]]
+
 ## Properties
 
 - *private* **Response Title** *string*  

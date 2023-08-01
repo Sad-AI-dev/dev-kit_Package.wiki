@@ -2,14 +2,13 @@
  *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
 
 # Universal Input Reciever
-
-[[/Img/Controllers/InputReceivers/UniversalInputReceiverInspector.PNG]]
-
 Allows for setting up of inputs through the editor.  
 It supports keycode inputs and codes from the input manager.
 The Input Receiver **stops reading inputs** when *Time.timeScale* is set to 0.
 
 This class does not support code interaction during runtime.
+
+[[/Img/Controllers/InputReceivers/UniversalInputReceiverInspector.PNG]]
 
 ## Properties
 

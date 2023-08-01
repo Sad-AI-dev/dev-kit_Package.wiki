@@ -4,6 +4,8 @@
 # Response Handler
 The response handler script handles the displaying of responses and triggering response events.  
 
+[[/Img/Systems/DialogueSystem/ResponseHandlerInspector.PNG]]
+
 ## Properties
 
 - *private* **Response Box** *Rect Transform*  
