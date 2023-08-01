@@ -9,6 +9,8 @@ AudioManager myAudioManager = AudioManager.instance;
 ```
 It should be noted that this only works so long there is at least 1 Audio Manager script attached to an object in the current scene.  
 
+[[/Img/Systems/SoundSystems/AudioManagerInspector.PNG]]
+
 ## Properties
 
 - *public* **Sounds** *UnityDictionary\<string, [Sound](sound)\>*  

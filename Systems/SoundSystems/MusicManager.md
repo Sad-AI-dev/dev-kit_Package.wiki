@@ -9,6 +9,8 @@ MusicManager myMusicManager = MusicManager.instance;
 ```
 It should be noted that this only works so long there is a Music Manager script attached to an object in the current scene.  
 
+[[/Img/Systems/SoundSystems/MusicManagerInspector.PNG]]
+
 ## Properties
 
 - *public* **Tracks** *UnityDictionary\<string, [Sound](sound)\>*  

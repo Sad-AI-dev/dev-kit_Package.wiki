@@ -4,6 +4,8 @@
 # Interactor
 The interactor script can be attached to the object in order to allow it to interact.  
 
+[[/Img/Systems/InteractionSystem/Interactor.PNG]]
+
 ## Properties
 
 - *public* **On Can Interact** *UnityEvent*  

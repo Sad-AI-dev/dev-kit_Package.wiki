@@ -12,6 +12,8 @@ public class MyRecipeSO : RecipeSO<string, string> {
 }
 ```
 
+[[/Img/Systems/RecipeSystem/RecipeSOInspector.PNG]]
+
 ## Properties
 
 - *public* **Inputs** *List\<Input\>*  

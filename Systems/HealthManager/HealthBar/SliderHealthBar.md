@@ -4,6 +4,8 @@
 # Slider Health Bar
 Inherits from the Health Bar class. Displays health through a UI Slider.  
 
+[[/Img/Systems/HealthSystem/SliderHealthBarInspector.PNG]]
+
 ## Properties
 
 - *public* **Target Slider** *Slider*  

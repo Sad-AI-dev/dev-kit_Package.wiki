@@ -5,6 +5,8 @@
 The Health Manager handles health, healing, taking damage and death. Can show it through a healthbar.  
 It has the following features:
 
+[[/Img/Systems/HealthSystem/HealthManagerInspector.PNG]]
+
 ## Properties
 
 - *public* **Health** *float*  

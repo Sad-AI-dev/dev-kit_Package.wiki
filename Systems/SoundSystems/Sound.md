@@ -4,6 +4,8 @@
 # Sound
 This class is used for storing settings for a sound clip.  
 
+[[/Img/Systems/SoundSystems/SoundInspector.PNG]]
+
 ## Properties
 
 - *public* **Clip** *AudioClip*  

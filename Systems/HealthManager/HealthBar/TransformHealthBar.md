@@ -4,6 +4,8 @@
 # Transform Health Bar
 Inherits from the Health Bar class. Displays health by scaling a Transform.  
 
+[[/Img/Systems/HealthSystem/TransformHealthBarInspector.PNG]]
+
 ## Properties
 
 - *public* **Target Transform** *Transform*  

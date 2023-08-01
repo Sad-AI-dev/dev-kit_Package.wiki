@@ -4,6 +4,8 @@
 The recipe processor holds recipes, use the *TryRecipe* to get a result output if the recipe is valid. 
 The recipe processor is not a Monobehaviour, to use it, add it as a variable to a different Monobehaviour.  
 
+[[/Img/Systems/RecipeSystem/RecipeProcessorInspector.PNG]]
+
 ## Properties
 
 - *public* **Recipes** *List\<[RecipeSO](recipeSO)\>*  

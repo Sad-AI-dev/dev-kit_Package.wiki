@@ -5,6 +5,9 @@ The Simple Inventory system can keep track of gaining and using items and keeps 
 The system has no build-in visuals. 
 The simple inventory is not a Monobehaviour, to use it, add it as a variable to a different Monobehaviour.  
 
+[[/Img/Systems/Inventory/SimpleInventoryInspector.PNG]]
+*above image may look significantly different based on the set type.*
+
 ## Properties
 
 - *public* **inventory** *UnityDictionary*  
