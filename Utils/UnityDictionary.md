@@ -15,6 +15,10 @@ foreach (KeyValuePair<string, int> pair in myUnityDict) {
 int value = myUnityDict["myKey"];
 ```
 
+[[/Img/Utils/UnityDictionaryInspector.PNG]]  
+*The above image shows a UntiyDictionary of Type int and string as a variable called 'names'.*  
+*The UnityDictionary may look significantly different based on the set types.*
+
 ## Properties
 
 - *private* **Dictionary** *List\<Pair\>*  

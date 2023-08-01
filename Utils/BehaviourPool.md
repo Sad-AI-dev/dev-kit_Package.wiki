@@ -7,6 +7,8 @@ To mark a MonoBehaviour ready to be reused, the GameObject the MonoBehviour is a
 myBehaviour.gameObject.SetActive(false);
 ```
 
+[[/Img/Utils/BehaviourPoolInspector.PNG]]
+
 ## Properties
 
 - *private* **prefab** *GameObject*  
@@ -18,7 +20,7 @@ If left as null, newly created objects will not have a parent object.
 
 - *public* **pool** *List\<T\>*  
 List of behaviours that can be reused.  
-Typically left empty, but can be prefilled with behaviours.
+Typically left empty, but can be prefilled with MonoBehaviours.
 
 ## Public Methods
 

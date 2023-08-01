@@ -3,6 +3,8 @@
 # Option Picker
 A class for chosing an option from a list.  
 
+[[/Img/Utils/OptionPickerInspector.PNG]]
+
 ## Properties
 
 - *public* **selectMode** *enum*  

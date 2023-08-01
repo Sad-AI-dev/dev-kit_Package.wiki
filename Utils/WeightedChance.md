@@ -4,6 +4,10 @@
 # Weighted Chance
 A class for handling weighted random chances.  
 
+[[/Img/Utils/WeightedChanceInspector.PNG]]  
+*The above image shows a WeightedChance of Type string as a variable called 'logs'.*  
+*The WeightedChance may look significantly different based on the set types.*
+
 ## Properties
 
 - *private* **Options** *List\<WeightedOption\>*  
