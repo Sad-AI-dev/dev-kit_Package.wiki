@@ -4,7 +4,7 @@
 # Interval Timer Manager
 The interval timer manager is a behaviour that allows for easy setting up and interacting with interval timers.  
 
-[[Img/Behaviours/World_Behaviours/IntervalTimerManagerInspector.PNG]]
+[[/Img/Behaviours/World_Behaviours/IntervalTimerManagerInspector.PNG]]
 
 ## Properties
 

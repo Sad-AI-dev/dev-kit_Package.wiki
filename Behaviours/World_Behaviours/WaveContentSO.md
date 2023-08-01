@@ -5,7 +5,7 @@
 This scriptable object stores the information for an individual wave.  
 Objects are spawned in the same order as the scriptable object.  
 
-[[Img/Behaviours/World_Behaviours/WaveContentSOInspector.PNG]]
+[[/Img/Behaviours/World_Behaviours/WaveContentSOInspector.PNG]]
 
 ## Properties
 

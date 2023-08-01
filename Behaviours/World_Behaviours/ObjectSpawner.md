@@ -4,7 +4,7 @@
 # Object Spawner
 The Object Spawner is used to spawn a prefab (or a selection of prefabs) at a list of positions.  
 
-[[Img/Behaviours/World_Behaviours/ObjectSpawnerInspector.PNG]]
+[[/Img/Behaviours/World_Behaviours/ObjectSpawnerInspector.PNG]]
 
 ## Properties
 

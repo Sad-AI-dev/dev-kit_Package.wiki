@@ -4,7 +4,7 @@
 # Rotator
 The rotator rotates the gameObject the behaviour is attached to in a predifined local direction.
 
-[[Img/Behaviours/World_Behaviours/RotatorInspector.PNG]]
+[[/Img/Behaviours/World_Behaviours/RotatorInspector.PNG]]
 
 ## Properties
 

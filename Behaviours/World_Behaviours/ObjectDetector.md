@@ -4,7 +4,7 @@
 # Object Detector
 Used to detect if something is overlapping with an attached (2D) trigger collider.  
 
-[[Img/Behaviours/World_Behaviours/ObjectDetectorInspector.PNG]]
+[[/Img/Behaviours/World_Behaviours/ObjectDetectorInspector.PNG]]
 
 ## Properties
 

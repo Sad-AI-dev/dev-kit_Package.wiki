@@ -5,7 +5,7 @@
 The mover moves the gameObject the behaviour is attached to in a predifined local direction. 
 Use the *StartMove* and *StopMove* functions to start and end moving respectively.  
 
-[[Img/Behaviours/World_Behaviours/MoverInspector.PNG]]
+[[/Img/Behaviours/World_Behaviours/MoverInspector.PNG]]
 
 ## Properties
 

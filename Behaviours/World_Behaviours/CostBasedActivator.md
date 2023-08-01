@@ -5,7 +5,7 @@
 The Cost Based Activator is a procedural behaviour that can invoke unity events based on their assigned costs.  
 This behaviour is ideal for systems such as procudural wave spawners.  
 
-[[Img/Behaviours/World_Behaviours/CostBasedActivatorInspector.PNG]]
+[[/Img/Behaviours/World_Behaviours/CostBasedActivatorInspector.PNG]]
 
 ## Properties
 

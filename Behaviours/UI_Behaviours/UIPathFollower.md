@@ -4,7 +4,7 @@
 # UI Path Follower
 The UI Path Follower moves the rect transform along a predefined list of rect transforms.  
 
-[[Img/Behaviours/UI_Behaviours/UIPathFollowerInspector.PNG]]
+[[/Img/Behaviours/UI_Behaviours/UIPathFollowerInspector.PNG]]
 
 ## Properties
 
