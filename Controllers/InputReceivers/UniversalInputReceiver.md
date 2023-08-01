@@ -32,7 +32,7 @@ Button inputs are intended for single button inputs, and has the following prope
 - *public* **Name** *string*  
 Used for orginazation in the editor, has no technical purpose.
 
-- *public* **On Button Down**  *UnityEvent*  
+- *public* **On Button Down** *UnityEvent*  
 Invoked when a tracked input is pressed down.
 - *public* **On Button Held** *UnityEvent*  
 Invoked when a tracked input is held down.
@@ -69,7 +69,7 @@ List of strings, these are input manager codes that are tracked for inputs.
 When set to true, reads the mouse scroll wheel as input source. Scrolling up is represented as positive and down as negative.
 
 ### Directional Input
-[[/Img/Controllers/InputReceivers/DirectionInputInspector.PNG]]  
+[[/Img/Controllers/InputReceivers/DirectionalInputInspector.PNG]]  
 
 Directional inputs are intended for 4 seperate inputs that act as a singular Vector2 from (-1, -1) to (1, 1). It has the following properties:
 

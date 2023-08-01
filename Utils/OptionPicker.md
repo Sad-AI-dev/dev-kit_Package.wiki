@@ -13,7 +13,7 @@ Has the following options:
     - *Random*: option is selected randomly.
     - *Round_Robin*: options is selected in order, starting at index 0 and ending at the end of the list, then looping back to 0 again.
 
-- *public* **options** *WeightedChance\<T\>*  
+- *public* **options** *[WeightedChance](weightedChance)\<T\>*  
 Options that the class can pick from.
 
 ## Public Methods

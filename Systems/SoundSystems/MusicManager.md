@@ -13,7 +13,7 @@ It should be noted that this only works so long there is a Music Manager script 
 
 ## Properties
 
-- *public* **Tracks** *UnityDictionary\<string, [Sound](sound)\>*  
+- *public* **Tracks** *[UnityDictionary](unityDictionary)\<string, [Sound](sound)\>*  
 Dictionary that stores settings for every music track in this system. To Add a new track to the system, add a new entry to the dictionary.  
 Because this is a dictionary, each *Key* must be unique. Each *Key* is associated with a *[Sound](sound)*.  
     

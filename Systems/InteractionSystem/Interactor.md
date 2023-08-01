@@ -17,4 +17,4 @@ Event is Invoked when the interactor moves out of range from an interactable and
 ## Public Methods
 
 -**TryInteract**()  
-Used to interact with a nearby *Interactable*.
+Used to interact with a nearby *[Interactable](interactable)*.

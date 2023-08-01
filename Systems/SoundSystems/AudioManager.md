@@ -13,7 +13,7 @@ It should be noted that this only works so long there is at least 1 Audio Manage
 
 ## Properties
 
-- *public* **Sounds** *UnityDictionary\<string, [Sound](sound)\>*  
+- *public* **Sounds** *[UnityDictionary](unityDictionary)\<string, [Sound](sound)\>*  
 Dictionary that stores settings for every sound effect in this system. To Add a new sound to the system, add a new entry to the dictionary.  
 Because this is a dictionary, each *Key* must be unique. Each *Key* is associated with a *[Sound](sound)*.  
     

@@ -16,7 +16,7 @@ The punctuations list controls additionals delays for specific characters.
 
 ## Data Types
 ### Punctuation
-[[Img/Systems/DialogueSystem/PunctuationInspector.PNG]]  
+[[/Img/Systems/DialogueSystem/PunctuationInspector.PNG]]  
 
 Stores the data for additional delays for a specific character.
 It has the following properties:  

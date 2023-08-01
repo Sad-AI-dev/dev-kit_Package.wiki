@@ -8,10 +8,10 @@ The Object Spawner is used to spawn a prefab (or a selection of prefabs) at a li
 
 ## Properties
 
-- *public* **Prefabs** *OptionPicker\<GameObject\>*  
+- *public* **Prefabs** *[OptionPicker](optionPicker)\<GameObject\>*  
 Settings for picking prefabs.
 
-- *public* **Spawn Points** *OptionPicker\<Transform\>*  
+- *public* **Spawn Points** *[OptionPicker](optionPicker)\<Transform\>*  
 Settings for picking spawn points.
 
 ## Editor Properties

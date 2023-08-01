@@ -8,7 +8,7 @@ The interval timer manager is a behaviour that allows for easy setting up and in
 
 ## Properties
 
-- *public* **Interval Timers** *UnityDictionary\<string, IntervalTimer>*  
+- *public* **Interval Timers** *[UnityDictionary](unityDictionary)\<string, IntervalTimer>*  
 List of all timers managed by this behaviour.
     
 ## Public Methods

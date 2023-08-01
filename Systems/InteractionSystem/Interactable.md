@@ -10,5 +10,5 @@ In order to function, the interactable needs a trigger collider to detect intera
 
 ## Properties
 
-- *public* **On Interact** *UnityEvent\<Interactor\>*  
+- *public* **On Interact** *UnityEvent\<[Interactor](interactor)\>*  
 Identical to On Interact Void, but passes the interactor that interacted with the object as a parameter.

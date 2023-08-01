@@ -11,7 +11,7 @@ Dialogue Data is a scriptable object script that is the main method of creating 
 - *private* **Dialogue** *List\<DialogueMessage\>*  
 Holds the content of a dialogue.
     
-- *private* **Responses** *List\<Response\>*  
+- *private* **Responses** *List\<[Response](response)\>*  
 Holds the responses for this dialogue. If left empty, dialogue will end after last text.
 
 ## Data Types

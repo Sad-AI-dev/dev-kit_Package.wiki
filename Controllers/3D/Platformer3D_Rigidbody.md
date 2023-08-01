@@ -25,7 +25,7 @@ Dictates the size of the jump input buffer. Jump buffer is used to allow the con
 - *public* **Coyote Time** *float*  
 Dictates the length of coyote time. Coyote time allows the controller to jump just after falling off a platform.  
 
-- *public* **Ground Detector** *GroundDetector3D*  
+- *public* **Ground Detector** *[ObjectDetector](objectDetector)*  
 reference to the ground detector that should be used.
 
 ## Public Methods

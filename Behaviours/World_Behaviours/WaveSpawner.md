@@ -23,7 +23,7 @@ This event invokes when a wave finishes spawning.
 - *public* **Waves** *List\<[WaveContentSO](waveContentSO)\>*  
 Stores the information for each wave.
 
-- *public* **Spawn Points** *OptionPicker\<Transform\>*  
+- *public* **Spawn Points** *[OptionPicker](optionPicker)\<Transform\>*  
 Stores settings for where objects should be spawned.
 
 - *public* **IsSpawning** *bool*  

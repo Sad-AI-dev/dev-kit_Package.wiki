@@ -10,7 +10,7 @@ The simple inventory is not a Monobehaviour, to use it, add it as a variable to 
 
 ## Properties
 
-- *public* **inventory** *UnityDictionary*  
+- *public* **inventory** *[UnityDictionary](unityDictionary)\<T, int\>*  
 Dictionary of every item and their respective count.
 
 ## Public Methods
