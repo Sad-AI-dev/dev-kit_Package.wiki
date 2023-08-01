@@ -25,6 +25,8 @@ This list stores all directional inputs being detected.
 The input reciever contains 3 seperate input types, each with it's own settings and uses.
 
 ### Button Input
+[[/Img/Controllers/InputReceivers/ButtonInputInspector.PNG]]  
+
 Button inputs are intended for single button inputs, and has the following properties:
 
 - *public* **Name** *string*  
@@ -44,6 +46,8 @@ List of keycodes, these keycodes are tracked for inputs.
 List of strings, these are input manager codes that are tracked for inputs.  
  
 ### Axis Input
+[[/Img/Controllers/InputReceivers/AxisInputInspector.PNG]]  
+
 Axis inputs are intended for 2 seperate inputs that act as a singular float axis from -1 to 1. It has the following properties:
 
 - *public* **Name** *string*  
@@ -65,6 +69,8 @@ List of strings, these are input manager codes that are tracked for inputs.
 When set to true, reads the mouse scroll wheel as input source. Scrolling up is represented as positive and down as negative.
 
 ### Directional Input
+[[/Img/Controllers/InputReceivers/DirectionInputInspector.PNG]]  
+
 Directional inputs are intended for 4 seperate inputs that act as a singular Vector2 from (-1, -1) to (1, 1). It has the following properties:
 
 - *public* **Name** *string*  

@@ -16,6 +16,8 @@ Holds the responses for this dialogue. If left empty, dialogue will end after la
 
 ## Data Types
 ### DialogueMessage
+[[/Img/Systems/DialogueSystem/DialogueMessageInspector.PNG]]  
+
 Contains information about a dialogue, has the following properties:
 
 - **Speaker** *string*  

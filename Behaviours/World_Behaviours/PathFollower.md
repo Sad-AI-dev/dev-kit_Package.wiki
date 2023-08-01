@@ -59,6 +59,8 @@ Used to stop moving along the path.
 
 ## Data Types
 ### Path Point
+[[/Img/Behaviours/World_Behaviours/PathPointInspector.PNG]]  
+
 Stores information about each point on the path.
 Each point in the path has the following properties:
 

@@ -169,6 +169,8 @@ Used to reset internal counters and other variables.
 
 ## Data Types
 ### Option
+[[/Img/Behaviours/World_Behaviours/OptionInspector.PNG]]  
+
 The Option class holds information related to a specific option that the behaviour may "purchase".
 Each *Option* has the following properties:
 

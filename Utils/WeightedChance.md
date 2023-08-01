@@ -82,6 +82,8 @@ Returns *False* if not.
 
 ## Data Types
 ### Weighted Option
+[[/Img/Utils/WeightedOptionInspector.PNG]]  
+
 Each option in weighted chance has the following features:  
 
 - **option** *T*  

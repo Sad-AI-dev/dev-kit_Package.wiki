@@ -13,6 +13,8 @@ Holds events for every Dialogue Data added in the list.
 
 ## Data Types
 ### Response Link
+[[Img/Systems/DialogueSystem/ResponselinkInspector.PNG]]  
+
 Links a piece of dialogue with a Unity event.
 It has the following properties:
 

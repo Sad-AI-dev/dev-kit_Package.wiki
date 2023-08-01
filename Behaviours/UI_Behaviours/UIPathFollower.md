@@ -1,4 +1,4 @@
-*class in: [Behaviour](behaviour) /*
+*class in: [Behaviours](behaviours) /*
  *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
 
 # UI Path Follower
@@ -50,6 +50,8 @@ Used to stop following the path.
 
 ## Data Types
 ### Path Point
+[[Img/Behaviours/UI_Behaviours/PathPointInspector.PNG]]  
+
 Path Points store information about a specific point in a path.
 Each point in the path has the following properties:
 

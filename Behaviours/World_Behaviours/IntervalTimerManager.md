@@ -26,6 +26,8 @@ Returns the timer with *Key* *timerName*. If no timer with *Key* *timerName* is 
 ## Data Types
 
 ### Interval Timer
+[[/Img/Behaviours/World_Behaviours/IntervalTimerInspector.PNG]]  
+
 The Interval timer is used to configure how a specific timer behaves.
 Each Timer has the following properties:
 

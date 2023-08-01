@@ -1,4 +1,4 @@
-*class in: [Behaviour](behaviour) /*
+*class in: [Behaviours](behaviours) /*
  *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
 
 # UI Toggle Mover
