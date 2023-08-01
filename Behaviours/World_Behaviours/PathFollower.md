@@ -4,6 +4,8 @@
 # Path Follower
 The path follower makes the gameobject that this behaviour is attached to follow a predetermined path.  
 
+[[Img/Behaviours/World_Behaviours/PathFollowerInspector.PNG]]
+
 ## Properties
 
 - *public* **Move Speed** *float*  

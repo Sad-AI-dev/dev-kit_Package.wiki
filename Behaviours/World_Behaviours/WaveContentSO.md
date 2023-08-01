@@ -5,11 +5,12 @@
 This scriptable object stores the information for an individual wave.  
 Objects are spawned in the same order as the scriptable object.  
 
+[[Img/Behaviours/World_Behaviours/WaveContentSOInspector.PNG]]
+
 ## Properties
 
 - *public* **Wave Content** *List\<ObjectGroup\>*  
 The list storing all information for the wave.  
-
 
 ## Data Types
 ### Object Group

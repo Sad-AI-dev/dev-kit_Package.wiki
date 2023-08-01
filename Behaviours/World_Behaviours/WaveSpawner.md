@@ -5,6 +5,8 @@
 The Wave Spawner is a behaviour that spawns predetermined sets of prefabs in set waves.  
 Data for each wave is stored using [Wave Content SO](waveContentSO).  
 
+[[Img/Behaviours/World_Behaviours/WaveSpawnerInspector.PNG]]
+
 ## Properties
 
 - *private* **Spawn On Start** *bool*  

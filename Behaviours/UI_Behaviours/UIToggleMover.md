@@ -5,6 +5,8 @@
 Used to move the rect transform that the toggle mover is attached to between two defined positions, 
 the position of the rect transform is considered the start position on *Start*.  
 
+[[Img/Behaviours/UI_Behaviours/UIToggleMoverInspector.PNG]]
+
 ## Properties
 
 - *private* **End Position** *RectTransform*  

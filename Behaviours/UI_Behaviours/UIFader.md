@@ -4,6 +4,8 @@
 # UI Fader
 Used to fade a UI Canvas Group. Use the *StartFade* and *StopFade* functions to start or stop fading the canvas group.  
 
+[[Img/Behaviours/UI_Behaviours/UIFaderInspector.PNG]]
+
 ## Properties
 
 - *public* **Target Group** *CanvasGroup*  

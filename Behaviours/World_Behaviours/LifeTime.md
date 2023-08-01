@@ -4,6 +4,8 @@
 # LifeTime
 The life time behaviour deactivates or destroys a gameobject after a set time.  
 
+[[Img/Behaviours/World_Behaviours/LifeTimeInspector.PNG]]
+
 ## Properties
 
 - *public* **Life Time** *float*  

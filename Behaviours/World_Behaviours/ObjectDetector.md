@@ -4,6 +4,8 @@
 # Object Detector
 Used to detect if something is overlapping with an attached (2D) trigger collider.  
 
+[[Img/Behaviours/World_Behaviours/ObjectDetectorInspector.PNG]]
+
 ## Properties
 
 - *public* **On Detect First Object** *UnityEvent*  
