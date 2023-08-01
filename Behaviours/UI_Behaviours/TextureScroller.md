@@ -5,6 +5,8 @@
 The Texture Scroller is a behaviour that scrolls and loops a UI image.  
 For the best result, set the sprite's *Wrap Mode* to *Repeat* in its import settings.  
 
+[[/Img/Behaviours/UI_Behaviours/TextureScrollerInspector.PNG]]
+
 ## Properties
 
 - *public* **Scroll Speed** *float*  

@@ -4,6 +4,8 @@
 # Class Name
 Short Description.  
 
+Picture goes here if applicable.
+
 ## Properties
 
 - *private/public* **variable name** *type*  
@@ -25,7 +27,7 @@ Description.
 
 ## Public Methods
 
-- **Function name**(parameter name *type*) returns *type*  
+- **Function name**(parameter name *type*(optional)) returns *type*  
 Description.
 
 ## Data Types

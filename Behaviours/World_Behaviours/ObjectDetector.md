@@ -13,11 +13,16 @@ Event that is Invoked every time a object is detected.
 - *public* **On Leave Last Object** *UnityEvent*  
 Event that is Invoked when last object goes out of range.  
 
-- *public* **Whitelist Tags** *List\<string\>*  
-List of tags that are allowed when an object is detected.
-- *public* **Blacklist Tags** *List\<string\>*  
-List of tags that are ignored when an object is detected.  
-Only used when *Whitelist Tags* is empty.
+- *public* **Filter Mode** *enum*
+Determines how detected objects are filtered.
+It has 3 modes:
+	- *None*: objects will not be filtered.
+	- *WhiteList*: objects will be ignored, unless their tag is in the *tagsToFilter* list.
+	- *BlackList*: objects will be ignored if their tag is in the *tagsToFilter* list.
+
+- *public* **Tags To Filter** *List\<string\>*  
+Only used when *filterMode* is set to *WhiteList* or *BlackList*.  
+List of tags that are filtered.
 
 ## Developer Notes
 **A quick note on use with Controllers**  
