@@ -4,6 +4,8 @@
 # Platformer 2D
 A controller with simple 2D platforming controls.  
 
+[[/Img/Controllers/2D/Platformer2DInspector.PNG]]
+
 ## Properties
 - *public* **Top Speed** *float*  
 Dictates the max velocity.

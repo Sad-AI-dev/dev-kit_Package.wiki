@@ -4,6 +4,8 @@
 # Top Down Controller
 A controller with simple top down 2D controls.  
 
+[[/Img/Controllers/2D/TopDownControllerInspector.PNG]]
+
 ## Properties
 
 - *public* **Top Speed** *float*  

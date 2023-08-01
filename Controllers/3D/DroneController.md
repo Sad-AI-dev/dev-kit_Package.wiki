@@ -4,6 +4,8 @@
 # Drone Controller
 A controller for 3 axis 3D movement.  
 
+[[/Img/Controllers/3D/DroneControllerInspector.PNG]]
+
 ## Properties
 
 - *public* **Hor Top Speed** *float*  

@@ -4,6 +4,8 @@
 # Platformer 3D Character Controller
 A controller for 3D platforming using the Character Controller component.  
 
+[[/Img/Controllers/3D/Platformer3DCharacterControllerInspector.PNG]]
+
 ## Properties
 
 - *public* **Top Speed** *float*  

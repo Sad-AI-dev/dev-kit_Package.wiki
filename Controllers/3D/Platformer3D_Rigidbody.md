@@ -4,6 +4,8 @@
 # Platformer 3D Rigidbody
 A controller for 3D platforming using the Rigidbody component.  
 
+[[/Img/Controllers/3D/Platformer3DRigidbodyInspector.PNG]]
+
 ## Properties
 
 - *public* **Top Speed** *float*  
