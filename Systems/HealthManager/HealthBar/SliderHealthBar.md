@@ -21,7 +21,7 @@ This is the target image of which the color will be changed based on the *Gradie
 When using the standard UI slider, this should be set to the *Fill* object, which can be found under the *Fill Area* object.
 
 - *public* **Gradient** *Gradient*  
-A gradient that is used to color the fill image. The leftmost color is used when the healthbar is full and the rightmost when the healthbar is empty.
+A gradient that is used to color the fill image. The leftmost color is used when the healthbar is empty and the rightmost when the healthbar is full.
 
 ## Public Methods
 

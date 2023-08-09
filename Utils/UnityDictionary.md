@@ -1,4 +1,5 @@
-*class in: [Utils](utils)*
+*class in: [Utils](utils) /*
+ *implements: [IDictionary\<TKey, TValue\>](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.idictionary-2?view=net-7.0)*
 
 # Unity Dictionary
 A class that integrates the Dictionary class into the unity editor.  
@@ -27,28 +28,43 @@ This list is shown in the inspector. It's values are internally converted to a d
 - *public* **Count** *int*  
 Returns the amount of entries currently in the dictionary. Cannot be set.
 
-- *public* **Keys** *KeyCollection*  
+- *public* **Keys** *ICollection\<Key\>*  
 Returns the internal key collection. Cannot be set.
 
-- *public* **Values** *ValueCollection*  
+- *public* **Values** *ICollection\<Value\>*  
 Returns the internal value collection. Cannot be set.
+
+- *public* **IsReadOnly** *bool*  
+Returns *False*. Cannot be set.
 
 ## Public Methods
 
-- **GetEnumerator**() returns *IEnumerator*  
-Returns the internal *IEnumerator*. Used to create foreach loop compatibility.
-
-- **ContainsKey**(key *TKey*) returns *bool*  
-Returns if the *key* is in the dictionary.
-
-- **ContainsValue**(value *TValue*) returns *bool*  
-Returns if the *value* is in the dictionary.
-
-- **Add**(key *TKey*, value *TValue*)  
+- **Add**(key *Key*, value *TValue*)  
+**Add**(pair *KeyValuePair\<Key, Value\>*)  
 Adds an entry to the dictionary.
 
-- **Remove**(key *TKey*)  
-Removes the entry with the key that matches *key*.
+- **Remove**(key *Key*) returns *bool*  
+**Remove**(pair *KeyValuePair\<Key, Value\>*) returns *bool*  
+Removes the entry with the key that matches *key*.  
+Returns *True* is the key was succesfully removed, *False* if not.
 
 - **Clear**()  
 Clears all entries within the dictionary.
+
+- **ContainsKey**(key *Key*) returns *bool*  
+Returns if the *key* is in the dictionary.
+
+- **ContainsValue**(value *Value*) returns *bool*  
+Returns if the *value* is in the dictionary.
+
+- **TryGetValue**(key *Key*, out value *Value*) returns *bool*  
+Sets *value* to the value matching *key* if the dictionary contains *key*.  
+Returns *True* if the dictionary contains *key*.  
+Returns *False* if not.
+
+- **CopyTo**(pairs *KeyValuePair\<Key, Value\>[]*, startIndex *int*)  
+Clears the *pairs* array and fills it with contents from the internal dictionary.  
+The contents of the dictionary is copied starting at the *startIndex*.
+
+- **GetEnumerator**() returns *IEnumerator\<KeyValuePair\<Key, Value\>\>*  
+Returns the internal *IEnumerator*. Used to create foreach loop compatibility.

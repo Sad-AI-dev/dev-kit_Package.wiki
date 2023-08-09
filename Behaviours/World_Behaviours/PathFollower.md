@@ -8,6 +8,9 @@ The path follower makes the gameobject that this behaviour is attached to follow
 
 ## Properties
 
+- *private* **Move on Start** *bool*  
+When set to true, the object will start following the path when *Start* is Invoked. When false, this does nothing.
+
 - *public* **Move Speed** *float*  
 Determines how fast the object moves along the path.
 
@@ -32,9 +35,6 @@ Dictates how rotation is handles while following the path, has the following opt
 
 - *private* **Rotate Speed** *float*  
 Determines how fast the object rotates to the target rotation.
-    
-- *private* **Move on Start** *bool*  
-When set to true, the object will start following the path when *Start* is Invoked. When false, this does nothing.
 
 - *public* **Path** *List\<Path Point\>*  
 A list that holds the points that make up the path that the object will follow. 

@@ -17,6 +17,9 @@ Dictates how fast the controller slows down.
 - *public* **On Move Dir Changed** *UnityEvent\<Vector2\>*  
 Event that is invoked when the move direction chances, passes Vector2 move direction as a parameter.  
 
+- *public* **Gravity Scale** *float*  
+Dictates how fast the controller falls.
+
 - *public* **Jump Height** *float*  
 Dictates how high the controller jumps.  
 

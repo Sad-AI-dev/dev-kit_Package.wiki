@@ -80,6 +80,9 @@ The *options* list is copied starting at the *startIndex*.
 Returns *True* if the *options* list contains a *WeightedOption* with *option* and removes the entry.  
 Returns *False* if not.
 
+- **GetEnumerator**() returns *IEnumerator\<T\>*  
+Returns the internal enumerator.
+
 ## Data Types
 ### Weighted Option
 [[/Img/Utils/WeightedOptionInspector.PNG]]  
