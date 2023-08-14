@@ -36,7 +36,7 @@ Description.
 
 Short Description
 
-- **variable name** *type*
+- **variable name** *type*  
 Description
 
 ## Developer Notes

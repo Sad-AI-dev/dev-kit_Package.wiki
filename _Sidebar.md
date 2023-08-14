@@ -6,6 +6,7 @@
 <details><summary><h2><a href="https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers">Controllers</a></h2></summary><p>
 
 - ### Input Receivers
+  - [Mouse Input Receiver][mouse_input_receiver]
   - [Universal Input Receiver][universal_input_receiver]
 
 - ### 2D
@@ -68,6 +69,9 @@
   - [Audio Manager][audio_manager]
   - [Music Manager][music_manager]
   - [Sound][sound]
+- ### [Status Effect System][status_effect_system]
+  - [Status Effect][status_effect]
+  - [Status Effect Manager][status_effect_manager]
 </p></details>
 
 <!--- Utils -->
@@ -89,6 +93,7 @@
 
 <!--- Controllers -->
 [controllers]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Controllers
+[mouse_input_receiver]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/MouseInputReceiver
 [universal_input_receiver]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/UniversalInputReceiver
 [platformer2d]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Platformer2D
 [top_down_controller]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/TopDownController
@@ -148,6 +153,10 @@
 [audio_manager]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/AudioManager
 [music_manager]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/MusicManager
 [sound]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Sound
+<!-- Status Effect System -->
+[status_effect_system]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/StatusEffectSystem
+[status_effect]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/StatusEffect
+[status_effect_manager]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/StatusEffectManager
 
 <!--- Utils -->
 [utils]: https://github.com/Sad-AI-dev/dev-kit_Package/wiki/Utils

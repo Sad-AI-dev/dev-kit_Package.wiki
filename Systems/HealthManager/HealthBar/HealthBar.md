@@ -7,6 +7,6 @@ To create a custom HealthBar, create a script that inherits from this class.
 
 ## Public Methods
 
-**UpdateHealthBar**(percentage *float*)  
+- **UpdateHealthBar**(percentage *float*)  
 An abstract function to be overwritten.  
 *percentage* is a number between 1 and 0, where 1 is full health and 0 is death.

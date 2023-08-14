@@ -64,6 +64,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "World_Behaviours", "World_B
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "InputReceivers", "InputReceivers", "{05641351-8643-4A50-AF5D-D429E3E14239}"
 	ProjectSection(SolutionItems) = preProject
+		Controllers\InputReceivers\MouseInputReceiver.md = Controllers\InputReceivers\MouseInputReceiver.md
 		Controllers\InputReceivers\UniversalInputReceiver.md = Controllers\InputReceivers\UniversalInputReceiver.md
 	EndProjectSection
 EndProject
@@ -133,6 +134,13 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "HealthBar", "HealthBar", "{
 		Systems\HealthManager\HealthBar\TransformHealthBar.md = Systems\HealthManager\HealthBar\TransformHealthBar.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "StatusEffectSystem", "StatusEffectSystem", "{702D70E4-B4B5-48CB-9A55-E3378C68D791}"
+	ProjectSection(SolutionItems) = preProject
+		StatusEffect.md = StatusEffect.md
+		StatusEffectManager.md = StatusEffectManager.md
+		StatusEffectSystem.md = StatusEffectSystem.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -154,6 +162,7 @@ Global
 		{6E5A1EC9-55EE-4EEA-8EFF-30BD015458EC} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
 		{BBDB3D3B-96A0-4892-9C68-16B7AE9D6E9B} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
 		{B56DFB87-A3BE-4971-9EA5-4F0378E29BC2} = {72686BDB-AE43-463D-8A86-54D20B68141A}
+		{702D70E4-B4B5-48CB-9A55-E3378C68D791} = {48359FEC-2EBD-4D29-BE28-FEAEC85A67B9}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D2A6DFBD-EEA9-4DF6-8386-F5650B260F44}

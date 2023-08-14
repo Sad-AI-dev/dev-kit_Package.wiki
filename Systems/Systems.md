@@ -9,4 +9,5 @@ The package includes the following systems:
 [Interaction System](interactionSystem)  
 [Simple Inventory](simpleInventory)  
 [Recipe System](recipeSystem)  
-[Sound Systems](soundSystems)
+[Sound Systems](soundSystems)  
+[Status Effect System](statusEffectSystem)  

@@ -4,6 +4,7 @@ Controllers contains scripts that form the basics for player movement, as well a
 The package includes the following controllers:  
 
 ## Input Reciever
+[Mouse Input Reciever](mouseInputReceiver)  
 [Universal Input Reciever](universalInputReceiver)
 
 ## 2D Controllers

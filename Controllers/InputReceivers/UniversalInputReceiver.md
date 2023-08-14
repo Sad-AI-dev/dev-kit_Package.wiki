@@ -63,10 +63,6 @@ List of keycodes, these keycodes are tracked for negative inputs along the axis.
         
 - *public* **Axis Codes** *List\<string\>*  
 List of strings, these are input manager codes that are tracked for inputs.  
-        
-- *public* **Read Mouse Scroll Wheel** *bool*  
-[Marked for Deprication]  
-When set to true, reads the mouse scroll wheel as input source. Scrolling up is represented as positive and down as negative.
 
 ### Directional Input
 [[/Img/Controllers/InputReceivers/DirectionalInputInspector.PNG]]  
@@ -96,5 +92,5 @@ List of strings, these are input manager codes that are tracked for inputs along
 
 **A quick note on input reading**  
 Due to the nature of tracking multiple inputs at a time, some compromises were made:  
-For button inputs, *on button down* and *on button up* can both be Invoked once per frame.  
+For button inputs, once an input has been detected, all subsequent inputs in that button input will be ignored for the remainder of that frame.  
 For axis inputs and directional inputs, when multiple changes are detected on an axis, the input furthest from neutral (0) will be used.
