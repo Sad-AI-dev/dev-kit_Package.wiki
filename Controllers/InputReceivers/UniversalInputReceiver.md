@@ -1,7 +1,7 @@
 *class in: [Controllers](controllers) /*
  *Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)*
 
-# Universal Input Reciever
+# Universal Input Receiver
 Allows for setting up of inputs through the editor.  
 It supports keycode inputs and codes from the input manager.
 The Input Receiver **stops reading inputs** when *Time.timeScale* is set to 0.
@@ -22,7 +22,7 @@ This list stores all axis inputs being detected.
 This list stores all directional inputs being detected.
 
 ## Data Types
-The input reciever contains 3 seperate input types, each with it's own settings and uses.
+The input receiver contains 3 seperate input types, each with it's own settings and uses.
 
 ### Button Input
 [[/Img/Controllers/InputReceivers/ButtonInputInspector.PNG]]  

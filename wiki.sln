@@ -136,9 +136,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "HealthBar", "HealthBar", "{
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "StatusEffectSystem", "StatusEffectSystem", "{702D70E4-B4B5-48CB-9A55-E3378C68D791}"
 	ProjectSection(SolutionItems) = preProject
-		StatusEffect.md = StatusEffect.md
-		StatusEffectManager.md = StatusEffectManager.md
-		StatusEffectSystem.md = StatusEffectSystem.md
+		Systems\StatusEffectSystem\StatusEffect.md = Systems\StatusEffectSystem\StatusEffect.md
+		Systems\StatusEffectSystem\StatusEffectManager.md = Systems\StatusEffectSystem\StatusEffectManager.md
+		Systems\StatusEffectSystem\StatusEffectSystem.md = Systems\StatusEffectSystem\StatusEffectSystem.md
 	EndProjectSection
 EndProject
 Global

@@ -3,9 +3,9 @@
 Controllers contains scripts that form the basics for player movement, as well as input detection.  
 The package includes the following controllers:  
 
-## Input Reciever
-[Mouse Input Reciever](mouseInputReceiver)  
-[Universal Input Reciever](universalInputReceiver)
+## Input Receiver
+[Mouse Input Receiver](mouseInputReceiver)  
+[Universal Input Receiver](universalInputReceiver)
 
 ## 2D Controllers
 These controllers are meant to be used within 2D space.
